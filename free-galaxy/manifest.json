@@ -1,0 +1,10 @@
+{
+  "id": "free-galaxy",
+  "name": "知识整理星系",
+  "version": "0.15.9",
+  "minAppVersion": "1.5.0",
+  "description": "纸感阅读式自由工作画布，采用精简分组操作与窄窗布局。",
+  "author": "20907",
+  "isDesktopOnly": false
+}
+
